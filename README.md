@@ -60,12 +60,14 @@ endmodule
 
     
 ## Truth Table
-<img width="1777" height="936" alt="Waveform" src="https://github.com/user-attachments/assets/970ef091-ac1f-43eb-8a39-f42fa93a73f9" />
-<img width="877" height="282" alt="Output" src="https://github.com/user-attachments/assets/691dce80-11dd-466d-b4f9-b3548c7a4865" />
+<img width="1777" height="899" alt="Waveform" src="https://github.com/user-attachments/assets/f4fbc2bb-9739-4485-bae0-98e8932d136d" />
+
 
 
  
 <img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />
+<img width="877" height="282" alt="Output" src="https://github.com/user-attachments/assets/905fda7f-646b-4911-b19d-3c5def9a2fc4" />
+
 
 ## Simulation Procedure
 STEP 1 – Open Terminal
