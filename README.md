@@ -20,11 +20,38 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
+```
+module ex_1(
+input  wire A, B,
+output wire y
+);
+assign y = ~A | B;
+endmodule
+```
 
 
 
 ## TestBench Program
-
+```
+module tb;
+reg A, B;
+wire y;
+ex_1 uut (.A(A), .B(B), .y(y));
+initial begin
+// ---- VCD dump setup ----
+$dumpfile("ex_1.vcd");   
+// name of the VCD file to be generated
+$dumpvars(0, tb);   // dump all signals in this testbench hierarchy
+$monitor("A=%b B=%b y=%b", 
+A,B,y);
+A=0; B=0; #10;
+A=0; B=1; #10;
+A=1; B=0; #10;
+A=1; B=1; #10;
+$finish;
+end
+endmodule
+```
 
 
 
@@ -33,6 +60,10 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
     
 ## Truth Table
+<img width="1777" height="936" alt="Waveform" src="https://github.com/user-attachments/assets/970ef091-ac1f-43eb-8a39-f42fa93a73f9" />
+<img width="877" height="282" alt="Output" src="https://github.com/user-attachments/assets/691dce80-11dd-466d-b4f9-b3548c7a4865" />
+
+
  
 <img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />
 
